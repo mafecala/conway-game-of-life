@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game of Life — Conway</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="gol-wrap">
+    <h1>Game of Life</h1>
+
+    <div id="toolbar">
+      <button id="btn-play">▶ Play</button>
+      <button id="btn-step">Paso</button>
+      <button id="btn-clear">Limpiar</button>
+      <button id="btn-random">Aleatorio</button>
+      <button id="btn-glider">Glider</button>
+      <button id="btn-pulsar">Pulsar</button>
+
+      <div id="speed-wrap">
+        <span>Velocidad</span>
+        <input type="range" id="speed" min="1" max="30" value="10" step="1" />
+        <span id="fps-out">10 fps</span>
+      </div>
+
+      <div id="stats">
+        <span>Gen: <b id="gen">0</b></span>
+        <span>Vivas: <b id="alive">0</b></span>
+      </div>
+    </div>
+
+    <div id="canvas-wrap">
+      <canvas id="c"></canvas>
+    </div>
+
+    <p id="hint">Clic o arrastra para dibujar · Pausa para editar libremente</p>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

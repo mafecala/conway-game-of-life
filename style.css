@@ -1,0 +1,151 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  background: #f5f4ef;
+  color: #1a1a18;
+  min-height: 100vh;
+  padding: 2rem 1.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #141412;
+    color: #e8e6d8;
+  }
+}
+
+#gol-wrap {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+  color: #1a1a18;
+}
+
+@media (prefers-color-scheme: dark) {
+  h1 { color: #e8e6d8; }
+}
+
+/* ── Toolbar ── */
+#toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+#toolbar button {
+  font-family: inherit;
+  font-size: 12px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 0.5px solid #b4b2a9;
+  background: #ffffff;
+  color: #1a1a18;
+  cursor: pointer;
+  transition: background 0.12s, color 0.12s;
+}
+
+#toolbar button:hover {
+  background: #f1efe8;
+}
+
+#toolbar button.active {
+  background: #1a1a18;
+  color: #ffffff;
+  border-color: #1a1a18;
+}
+
+@media (prefers-color-scheme: dark) {
+  #toolbar button {
+    background: #2c2c2a;
+    color: #e8e6d8;
+    border-color: #444441;
+  }
+  #toolbar button:hover {
+    background: #3c3c39;
+  }
+  #toolbar button.active {
+    background: #e8e6d8;
+    color: #1a1a18;
+    border-color: #e8e6d8;
+  }
+}
+
+/* ── Speed control ── */
+#speed-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: #888780;
+}
+
+#speed-wrap input[type="range"] {
+  width: 80px;
+  accent-color: #1a1a18;
+  cursor: pointer;
+}
+
+@media (prefers-color-scheme: dark) {
+  #speed-wrap { color: #888780; }
+  #speed-wrap input[type="range"] { accent-color: #e8e6d8; }
+}
+
+/* ── Stats ── */
+#stats {
+  margin-left: auto;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  font-size: 11px;
+  color: #888780;
+}
+
+#stats b {
+  color: #1a1a18;
+  font-weight: 500;
+}
+
+@media (prefers-color-scheme: dark) {
+  #stats b { color: #e8e6d8; }
+}
+
+/* ── Canvas ── */
+#canvas-wrap {
+  border: 0.5px solid #d3d1c7;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: crosshair;
+  background: #ffffff;
+}
+
+canvas {
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  #canvas-wrap {
+    border-color: #2c2c2a;
+    background: #1a1a18;
+  }
+}
+
+/* ── Hint ── */
+#hint {
+  font-size: 11px;
+  color: #b4b2a9;
+  margin-top: 8px;
+}
